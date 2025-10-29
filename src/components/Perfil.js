@@ -6,9 +6,9 @@ export default function Perfil() {
             <h1 className="text-3xl font-bold">Meu Perfil</h1>
             <p className="mt-4 text-gray-700">Informações sobre mim</p>
             <br></br>
-            <p className="mt-4 text-gray-700">Tenho 18 anos</p>
+            <p className="mt-4 text-gray-700">Tenho 16 anos</p>
             <br></br>
-            <p className="mt-4 text-gray-700">Moro com meus avós e minha irmã.</p>
+            <p className="mt-4 text-gray-700">Moro com meus pais e minha irmã.</p>
         </section>
     );
 }
